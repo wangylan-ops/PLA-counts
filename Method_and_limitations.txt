@@ -1,0 +1,33 @@
+PLA-4: estimated red fluorescent foci inside blue nuclear masks
+Analysis date: 10 November 2026
+
+Scope and sources
+All 40 user-specified fields from PLA-4 were analyzed. CH3 was used for red foci and CH4 for blue nuclear segmentation. Field identifiers preserve the source folder names. Groups C2-C9 are folder-prefix summaries only; no treatment labels or independent biological replicate structure were inferred.
+The first/full-resolution TIFF frame is 1920 x 1440 RGB, 8 bits per displayed channel; the additional frame is a thumbnail. These are rendered channel exports, not raw quantitative intensity stacks. Images were not resized for red-peak detection. The channels were assumed co-registered based on matching images and visual alignment; no registration transform was applied.
+
+Scale
+The visible scale-bar label is 20 micrometres. The horizontal white line measures 264 pixels in all fields: 13.2 pixels per micrometre. The detector scale factor relative to the earlier screenshot workflow is 264/77 = 3.428571.
+
+Nuclear segmentation
+Blue intensity was Gaussian-smoothed with sigma 3.428571 pixels. Initial masks required smoothed blue >22/255 and the unsmoothed blue channel >2 times each red and green channel. Connected components were initialized on a grid sampled every 2 pixels; their minimum area was 150*(264/77)^2/4 sampled pixels. These masks were expanded to native resolution for final refinement and counting.
+Touching components were visually reviewed. Clearly distinguishable nuclear centers were manually supplied where needed, and pixels within the original component were assigned to the nearest center. These splits are provisional and are flagged manual_split_touching_cluster. This is an approximate partition, not a validated nuclear boundary model. Lobed and overlapping nuclei can remain ambiguous, particularly in crowded C2-1_09.
+For each candidate region, the final threshold was max(22, 0.2*maximum smoothed blue within that region). The connected piece closest to the selected center was retained if its area was at least 100*(264/77)^2 pixels (about 1,176 pixels). Unsegmented faint nuclei are not treated as zero-focus nuclei.
+
+Red peak detection
+The red channel was processed with a difference of Gaussian filters: sigma 2.228571 pixels minus sigma 6.857143 pixels. Candidate peaks were 3x3 local maxima with DoG response >=8 and original red intensity >=25/255. Their centers had to fall inside a final nuclear mask. Candidates were sorted by decreasing DoG response, retaining peaks at least 10.285714 pixels (approximately 0.779 micrometres) apart. Suppression was applied across the field, including neighboring masks. Each retained peak was assigned to the mask containing its center.
+The same settings were used for every field. No per-field red normalization or contrast adjustment was performed for counting. Sensitivity columns repeat peak detection at DoG thresholds 6 and 10, retaining all other settings. These are parameter-sensitivity results, not confidence intervals.
+
+Inclusion and quality review
+All candidate-mask counts, including excluded masks, are retained in the per-nucleus table. Primary totals and averages use only rows with included=true.
+Masks reaching within approximately 3 pixels of an image boundary are excluded because the full nucleus may not be visible. Masks intersecting the scale-bar/text rectangle (line x-range +/-4 pixels, from 55 pixels above to 5 below the bar) are excluded because annotation can obscure signal.
+Three visually incomplete masks caused by weak blue signal are also excluded: C6-1_22 IDs 8 and 11; C8-1_30 ID 12. Their counts remain in the detailed file. These two fields contain additional dim blue nuclei that were not reliably segmented. Their summaries therefore describe the retained, analyzable masks, not every visible cell in the field. Other masks may also have threshold-dependent boundaries.
+Manual splits are flagged for review and remain included unless another exclusion applies. All 40 annotated images were reviewed at overview scale; this is not exhaustive manual validation of every fluorescent punctum.
+
+Files and interpretation
+PLA4_per_nucleus.csv: one candidate nuclear mask per row, counts at thresholds 6/8/10, centroid, mask area, inclusion flag, reason for exclusion, and review note. foci_count is the primary threshold-8 estimate. red_saturated_fraction is the fraction of pixels in the mask with red channel=255, not an acquisition-level saturation measurement.
+PLA4_field_summary.csv: field-level counts, total detected foci in included masks, mean, sample SD, median, sensitivity totals and scale-bar length. candidate_nuclei means candidate masks retained by the algorithm, not a guaranteed exhaustive cell count.
+PLA4_group_summary.csv: pooled foci/nucleus and equally weighted mean of five field means for each folder prefix. SD is across field means. Fields are not assumed to be independent biological replicates, and no inferential statistics were performed.
+annotated/: native-size overlays. Cyan = mask boundary; yellow rings = threshold-8 detected peak centers; label = nucleus ID:count; asterisk = excluded from summary. Counts for excluded objects are shown to support review.
+
+Limitations
+Results are provisional estimates of resolved 2D fluorescent peaks, not validated counts of PLA molecules or 3D foci. Merged puncta, weak foci, saturation, image rendering, optical resolution and segmentation uncertainty can change counts. A zero means no peaks passed the specified thresholds within that mask; it does not prove absence of biological signal. Acquisition/exposure and display settings were not supplied, so cross-group comparisons should remain descriptive until their comparability is confirmed. Original quantitative channels and negative controls would allow stronger threshold validation.

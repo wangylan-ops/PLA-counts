@@ -1,0 +1,802 @@
+[
+  {
+    "field": "C2-1_05",
+    "path": "/Users/yanlanwang/Desktop/PLA-4/C2-1_05",
+    "3": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    },
+    "4": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    }
+  },
+  {
+    "field": "C2-1_06",
+    "path": "/Users/yanlanwang/Desktop/PLA-4/C2-1_06",
+    "3": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    },
+    "4": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    }
+  },
+  {
+    "field": "C2-1_07",
+    "path": "/Users/yanlanwang/Desktop/PLA-4/C2-1_07",
+    "3": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    },
+    "4": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    }
+  },
+  {
+    "field": "C2-1_08",
+    "path": "/Users/yanlanwang/Desktop/PLA-4/C2-1_08",
+    "3": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    },
+    "4": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    }
+  },
+  {
+    "field": "C2-1_09",
+    "path": "/Users/yanlanwang/Desktop/PLA-4/C2-1_09",
+    "3": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    },
+    "4": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    }
+  },
+  {
+    "field": "C3-1",
+    "path": "/Users/yanlanwang/Desktop/PLA-4/C3-1",
+    "3": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    },
+    "4": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    }
+  },
+  {
+    "field": "C3-1_01",
+    "path": "/Users/yanlanwang/Desktop/PLA-4/C3-1_01",
+    "3": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    },
+    "4": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    }
+  },
+  {
+    "field": "C3-1_02",
+    "path": "/Users/yanlanwang/Desktop/PLA-4/C3-1_02",
+    "3": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    },
+    "4": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    }
+  },
+  {
+    "field": "C3-1_03",
+    "path": "/Users/yanlanwang/Desktop/PLA-4/C3-1_03",
+    "3": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    },
+    "4": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    }
+  },
+  {
+    "field": "C3-1_04",
+    "path": "/Users/yanlanwang/Desktop/PLA-4/C3-1_04",
+    "3": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    },
+    "4": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    }
+  },
+  {
+    "field": "C4-1_10",
+    "path": "/Users/yanlanwang/Desktop/PLA-4/C4-1_10",
+    "3": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    },
+    "4": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    }
+  },
+  {
+    "field": "C4-1_11",
+    "path": "/Users/yanlanwang/Desktop/PLA-4/C4-1_11",
+    "3": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    },
+    "4": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    }
+  },
+  {
+    "field": "C4-1_12",
+    "path": "/Users/yanlanwang/Desktop/PLA-4/C4-1_12",
+    "3": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    },
+    "4": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    }
+  },
+  {
+    "field": "C4-1_13",
+    "path": "/Users/yanlanwang/Desktop/PLA-4/C4-1_13",
+    "3": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    },
+    "4": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    }
+  },
+  {
+    "field": "C4-1_14",
+    "path": "/Users/yanlanwang/Desktop/PLA-4/C4-1_14",
+    "3": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    },
+    "4": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    }
+  },
+  {
+    "field": "C5-1_15",
+    "path": "/Users/yanlanwang/Desktop/PLA-4/C5-1_15",
+    "3": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    },
+    "4": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    }
+  },
+  {
+    "field": "C5-1_16",
+    "path": "/Users/yanlanwang/Desktop/PLA-4/C5-1_16",
+    "3": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    },
+    "4": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    }
+  },
+  {
+    "field": "C5-1_17",
+    "path": "/Users/yanlanwang/Desktop/PLA-4/C5-1_17",
+    "3": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    },
+    "4": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    }
+  },
+  {
+    "field": "C5-1_18",
+    "path": "/Users/yanlanwang/Desktop/PLA-4/C5-1_18",
+    "3": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    },
+    "4": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    }
+  },
+  {
+    "field": "C5-1_19",
+    "path": "/Users/yanlanwang/Desktop/PLA-4/C5-1_19",
+    "3": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    },
+    "4": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    }
+  },
+  {
+    "field": "C6-1_20",
+    "path": "/Users/yanlanwang/Desktop/PLA-4/C6-1_20",
+    "3": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    },
+    "4": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    }
+  },
+  {
+    "field": "C6-1_21",
+    "path": "/Users/yanlanwang/Desktop/PLA-4/C6-1_21",
+    "3": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    },
+    "4": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    }
+  },
+  {
+    "field": "C6-1_22",
+    "path": "/Users/yanlanwang/Desktop/PLA-4/C6-1_22",
+    "3": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    },
+    "4": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    }
+  },
+  {
+    "field": "C6-1_23",
+    "path": "/Users/yanlanwang/Desktop/PLA-4/C6-1_23",
+    "3": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    },
+    "4": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    }
+  },
+  {
+    "field": "C6-1_24",
+    "path": "/Users/yanlanwang/Desktop/PLA-4/C6-1_24",
+    "3": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    },
+    "4": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    }
+  },
+  {
+    "field": "C7-1_25",
+    "path": "/Users/yanlanwang/Desktop/PLA-4/C7-1_25",
+    "3": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    },
+    "4": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    }
+  },
+  {
+    "field": "C7-1_26",
+    "path": "/Users/yanlanwang/Desktop/PLA-4/C7-1_26",
+    "3": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    },
+    "4": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    }
+  },
+  {
+    "field": "C7-1_27",
+    "path": "/Users/yanlanwang/Desktop/PLA-4/C7-1_27",
+    "3": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    },
+    "4": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    }
+  },
+  {
+    "field": "C7-1_28",
+    "path": "/Users/yanlanwang/Desktop/PLA-4/C7-1_28",
+    "3": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    },
+    "4": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    }
+  },
+  {
+    "field": "C7-1_29",
+    "path": "/Users/yanlanwang/Desktop/PLA-4/C7-1_29",
+    "3": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    },
+    "4": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    }
+  },
+  {
+    "field": "C8-1_30",
+    "path": "/Users/yanlanwang/Desktop/PLA-4/C8-1_30",
+    "3": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    },
+    "4": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    }
+  },
+  {
+    "field": "C8-1_31",
+    "path": "/Users/yanlanwang/Desktop/PLA-4/C8-1_31",
+    "3": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    },
+    "4": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    }
+  },
+  {
+    "field": "C8-1_32",
+    "path": "/Users/yanlanwang/Desktop/PLA-4/C8-1_32",
+    "3": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    },
+    "4": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    }
+  },
+  {
+    "field": "C8-1_33",
+    "path": "/Users/yanlanwang/Desktop/PLA-4/C8-1_33",
+    "3": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    },
+    "4": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    }
+  },
+  {
+    "field": "C8-1_34",
+    "path": "/Users/yanlanwang/Desktop/PLA-4/C8-1_34",
+    "3": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    },
+    "4": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    }
+  },
+  {
+    "field": "C9-1_35",
+    "path": "/Users/yanlanwang/Desktop/PLA-4/C9-1_35",
+    "3": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    },
+    "4": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    }
+  },
+  {
+    "field": "C9-1-36",
+    "path": "/Users/yanlanwang/Desktop/PLA-4/C9-1-36",
+    "3": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    },
+    "4": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    }
+  },
+  {
+    "field": "C9-1-37",
+    "path": "/Users/yanlanwang/Desktop/PLA-4/C9-1-37",
+    "3": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    },
+    "4": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    }
+  },
+  {
+    "field": "C9-1-38_01",
+    "path": "/Users/yanlanwang/Desktop/PLA-4/C9-1-38_01",
+    "3": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    },
+    "4": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    }
+  },
+  {
+    "field": "C9-1-39_02",
+    "path": "/Users/yanlanwang/Desktop/PLA-4/C9-1-39_02",
+    "3": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    },
+    "4": {
+      "size": [
+        1920,
+        1440
+      ],
+      "mode": "RGB",
+      "frames": 2
+    }
+  }
+]
